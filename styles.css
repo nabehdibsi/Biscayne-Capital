@@ -1,4 +1,4 @@
-/* Biscayne Capital styles */ 
+/* Optimized Biscayne Capital styles (circular avatars via CSS) */
 :root{--bg:#0b1020;--bg-alt:#0f1530;--card:#121938;--text:#e6e8f0;--muted:#b6bed2;--brand:#4cc3ff;--brand-2:#7be0b8;--accent:#ffe38d;--border:rgba(255,255,255,.08)}
 *{box-sizing:border-box}html,body{margin:0;padding:0}
 body{font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial;color:var(--text);background:radial-gradient(1200px 600px at 10% -10%, rgba(76,195,255,.15), transparent 40%),radial-gradient(1000px 500px at 90% -10%, rgba(123,224,184,.12), transparent 40%),var(--bg);line-height:1.6}
@@ -29,7 +29,7 @@ h1{font-size:clamp(2rem,4vw,3.2rem)}h2{font-size:clamp(1.6rem,3vw,2.2rem)}h3{fon
 .mission{margin-top:18px;padding:14px 16px;border-radius:12px;background:rgba(255,227,141,.1);border:1px solid rgba(255,227,141,.4)}
 .logos .logo-card{display:flex;align-items:center;justify-content:center;height:86px;border:1px dashed var(--border);border-radius:14px;color:var(--muted);background:rgba(255,255,255,.02);font-weight:700;text-align:center;padding:0 10px}
 .people .person{background:var(--card);border:1px solid var(--border);border-radius:16px;padding:20px;text-align:center}
-.avatar-img{width:160px;height:160px;border-radius:50%;display:block;margin:0 auto 12px auto;border:2px solid rgba(255,255,255,.2)}
+.avatar-img{border-radius:50%;display:block;margin:0 auto 12px auto;border:2px solid rgba(255,255,255,.2)}
 .cred-note{margin-top:12px;color:var(--muted)}
 .contact-box{border:1px dashed var(--border);border-radius:12px;padding:16px;background:rgba(255,255,255,.02);margin-bottom:16px}
 .contact-form label{display:block}
